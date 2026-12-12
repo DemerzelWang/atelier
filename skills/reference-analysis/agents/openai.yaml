@@ -1,0 +1,6 @@
+interface:
+  display_name: "Atelier · 参考研究"
+  short_description: "从作品证据里提炼创作手法，迁移到你自己的题材与工具中"
+  default_prompt: "$atelier:reference-analysis 帮我研究这个参考片段，分清画面证据和制作推测，把它的光线与节奏用在我的旅行片里。"
+policy:
+  allow_implicit_invocation: true

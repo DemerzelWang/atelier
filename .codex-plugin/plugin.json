@@ -1,0 +1,33 @@
+{
+  "name": "atelier",
+  "version": "1.0.0",
+  "description": "跨媒介视觉创意与提示词设计。按任务探索创意、分析参考、诊断作品、撰写或转换可复制的创作指令。",
+  "author": {
+    "name": "DemerzelWang"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/DemerzelWang/atelier",
+  "repository": "https://github.com/DemerzelWang/atelier.git",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Atelier · 创意工坊",
+    "shortDescription": "把说不清的画面，写成可直接用的创作提示词",
+    "longDescription": "从一句感觉、一张照片或一个参考片段出发。Atelier 帮你找方向、拆解参考、诊断作品，把创意写成适合建模、摄影、剪辑和生成模型的提示词。保留认可的细节，创作决定由你掌握。",
+    "developerName": "DemerzelWang",
+    "category": "Creativity",
+    "capabilities": [
+      "Interactive"
+    ],
+    "brandColor": "#13564F",
+    "brandColorDark": "#8ACFC1",
+    "composerIcon": "./assets/mark.png",
+    "composerIconDark": "./assets/mark-dark.png",
+    "logo": "./assets/mark.png",
+    "logoDark": "./assets/mark-dark.png",
+    "defaultPrompt": [
+      "我能描述感觉，但不会说专业术语。帮我把想法写成一份可直接复制的创作 Prompt。",
+      "这版作品有点假。保留我喜欢的地方，找出最该改的一处，写一版返修指令。",
+      "把同一个场景分别写成给建模 Agent、图像模型和视频模型的三份 Prompt。"
+    ]
+  }
+}

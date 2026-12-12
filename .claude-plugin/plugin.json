@@ -1,0 +1,11 @@
+{
+  "name": "atelier",
+  "version": "1.0.0",
+  "description": "跨媒介视觉创意与提示词设计。按任务探索创意、分析参考、诊断作品、撰写或转换可复制的创作指令。",
+  "author": {
+    "name": "DemerzelWang"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/DemerzelWang/atelier",
+  "repository": "https://github.com/DemerzelWang/atelier.git"
+}

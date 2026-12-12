@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; connect-src 'none'; object-src 'none'; base-uri 'none'">
+<title>Atelier · 创意工坊 / 提示词样例册</title>
+<style>
+:root{color-scheme:light;--paper:#f9f7f0;--panel:#fffefb;--line:#d7ded2;--ink:#1a302c;--muted:#516963;--accent:#13564f;--active:#e0ebe3;--ember:#984729;--surface:#f2f3eb;--on:#fffdf4;--f:'Microsoft YaHei UI','Microsoft YaHei',sans-serif;--s:'STSong','Songti SC','SimSun',serif}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--paper:#121e1c;--panel:#1d2d29;--line:#355049;--ink:#eff2e6;--muted:#b4c8c2;--accent:#a2dfce;--active:#22433c;--ember:#f1b789;--surface:#172823;--on:#0c3734}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.8 var(--f);-webkit-font-smoothing:antialiased}
+button{border:0;cursor:pointer;color:inherit;font:inherit;background:none;padding:0}
+button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(--ember);outline-offset:3px}
+button:hover{color:var(--ember)}
+.wrap{max-width:1210px;margin:auto;padding:0 40px}
+header{border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:12px;padding:23px 0}
+header .brand{display:flex;gap:13px;align-items:center}
+header img{display:block;width:48px;height:48px}
+header strong{display:block;font:600 29px/1.05 Georgia,serif;letter-spacing:-1.2px}
+header small{font-size:12px;color:var(--muted);letter-spacing:.18em}
+nav{display:flex;gap:20px;align-items:center;justify-content:flex-end}
+nav button{font-size:14px;color:var(--muted);border-bottom:2px solid transparent;padding:7px 0}
+nav button.active{border-color:var(--accent);color:var(--accent);font-weight:bold}
+main{padding:38px 0 60px}
+.layout{display:grid;grid-template-columns:233px 1fr;gap:52px;align-items:start}
+aside{position:sticky;top:16px}
+.overline{font-size:12px;letter-spacing:.13em;font-weight:600;color:var(--muted)}
+#choices{margin-top:13px}
+#choices button{display:flex;align-items:center;gap:17px;width:100%;text-align:left;border-radius:6px;padding:9px 11px;margin:1px 0;font-size:14px}
+#choices button span{font:italic 16px Georgia,serif;opacity:.78}
+#choices button.active{background:var(--accent);color:var(--on)}
+#choices button:hover:not(.active){background:var(--active)}
+#mobile{display:none;width:100%;font:inherit;line-height:1.6;background:var(--panel);padding:12px;border:1px solid var(--line);border-radius:7px}
+article{min-width:0}
+.head{display:flex;align-items:center;gap:12px;color:var(--accent);font:14px/1.4 Consolas,monospace;flex-wrap:wrap}
+.head .n{font:italic 18px Georgia,serif;color:var(--ember)}
+h1{font:600 clamp(30px,3.25vw,44px)/1.36 var(--s);margin:12px 0 6px;letter-spacing:-.02em}
+h2{margin:0;font-size:16px;color:var(--accent)}
+p{margin:0 0 12px}
+.note,.muted{color:var(--muted)}
+.note{margin-bottom:26px;font-size:15px}
+.unit{border-top:1px solid var(--line);padding:22px 0 23px}
+.unit .bar{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-bottom:10px}
+.unit .body{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.95;font-size:16px}
+.unit.en .body{font:18px/1.7 Georgia,var(--s);letter-spacing:.005em}
+.user{background:var(--active);padding:16px 22px 20px;border-radius:10px;border:0;margin-bottom:26px}
+.user .body{font-size:15px}
+.copy{display:inline-flex;align-items:center;gap:7px;flex-shrink:0;padding:6px 10px;border:1px solid var(--line);border-radius:6px;font-size:13px;line-height:1.5;background:var(--panel);color:var(--accent)}
+.copy.primary{background:var(--accent);color:var(--on);border-color:var(--accent)}
+.copy:hover{box-shadow:0 2px 7px #092b251a;border-color:var(--accent)}
+.copy svg{width:14px;height:14px;stroke:currentColor;fill:none;stroke-width:1.6}
+#review{border-left:3px solid var(--ember);padding:1px 0 1px 15px;margin:7px 0 28px;font-size:14px;color:var(--muted)}
+#review b{color:var(--ember);display:block;margin-bottom:3px}
+.endrow{border-top:1px solid var(--line);padding-top:16px;display:flex;gap:18px;justify-content:space-between;align-items:center}
+.endrow button{font-weight:bold;color:var(--accent)}
+.endrow span{color:var(--muted);font:14px Georgia,serif}
+.legend{font-size:12px;line-height:1.8;margin-top:20px;color:var(--muted)}
+.guide{max-width:870px;margin:0 auto}
+.guide .unit{padding:22px 0}
+code{color:var(--accent);font-family:Consolas,monospace;overflow-wrap:anywhere}
+.guide pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--active);padding:14px;border-radius:8px;font-size:13px}
+.guide .big{font:32px/1.3 var(--s);color:var(--accent)}
+.guide ul{padding:0 0 0 24px}
+.guide li{margin-block:8px}
+[hidden]{display:none!important}
+#hint{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:var(--accent);color:var(--on);border-radius:20px;padding:6px 19px;white-space:nowrap;font-size:14px}
+textarea{font:14px/1.7 var(--f);width:100%;min-height:100px;background:var(--panel);color:var(--ink)}
+@media(max-width:860px){.wrap{padding:0 22px}.layout{grid-template-columns:184px 1fr;gap:30px}#choices button{gap:10px;padding:9px 8px}h1{font-size:32px}}
+@media(max-width:680px){.wrap{padding:0 18px}header{flex-wrap:wrap;padding:16px 0 9px}header img{width:40px;height:40px}header strong{font-size:26px}header small{letter-spacing:.1em}nav{gap:14px}nav button{font-size:13px}main{padding:20px 0 35px}.layout{display:block}aside{position:static;margin-bottom:24px}aside .overline,#choices,.sidehelp{display:none}#mobile{display:block}.head{font-size:12px}h1{font-size:28px}.note{margin-bottom:18px}.unit .bar{gap:6px;flex-wrap:wrap}.unit .body{font-size:15px}.user{padding:15px}.copy{font-size:12px}.guide .unit{padding:15px 0}}
+h1{text-wrap:balance}
+@media(max-width:680px){h1{font-size:clamp(22px,6.9vw,28px)}}
+@media(max-height:780px) and (min-width:681px){aside{position:static}}
+.unit .body{overflow-wrap:break-word}
+#status .body{overflow-wrap:anywhere}
+button:disabled{opacity:.5}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<div class="brand"><picture><source media="(prefers-color-scheme:dark)" srcset="@DARK@"><img src="@LIGHT@" alt=""></picture><div><strong>Atelier</strong><small>创意工坊 · @VERSION@</small></div></div>
+<nav aria-label="手册"><button data-page="book" class="active">实战样例</button><button data-page="guide">怎么用</button><button data-page="tests">关于本册</button></nav>
+</header>
+<main>
+<section id="book" class="layout">
+<aside><div class="overline">创作场景　/　11</div><div id="choices"></div><select id="mobile" aria-label="切换创作场景"></select>
+<div class="legend sidehelp">先安装插件，再将请求粘贴到新的 Codex 对话。<br>也可以直接复制下游提示词。<br>本册离线可用，不会发送素材。</div></aside>
+<article id="case"><div class="head"><span id="index" class="n"></span><span id="entry"></span></div><h1 id="title"></h1><p id="brief" class="note"></p><div id="question"></div><div id="results"></div><div id="review"></div>
+<div class="endrow"><button id="prev">← 上一例</button><span id="count"></span><button id="next">下一例 →</button></div>
+<div class="legend">下游稿件为随插件编写的参考示范，实际输出随素材与可用工具变化。复制请求会带上对应的 Skill 名称。</div>
+</article></section>
+<section class="guide" id="guide" hidden>
+<div class="overline">给第一次使用的你</div><h1>先说一个感觉就够了。</h1>
+<p class="note">在新的 Codex 对话里用自己的话描述任务，或输入下面的 Skill 名称精确选择。你无需先判断问题出在材质、调色还是镜头。</p>
+<div class="unit">
+<h2>一句话就可以起步</h2>
+<p>“我喜欢这张图的天空，山和水却有点假。保留天空和构图，帮我写一份给 Blender 的修改 Prompt。你来判断先改哪里。”</p>
+<p>如果参考图、原片或工程对结果很重要，随请求一并提供。发到另一个工具时，也要把它实际需要的附件一同带过去。</p></div>
+<div id="entries"></div>
+<div class="unit"><h2>按需补一句</h2>
+<ul><li>“你定，直接给最佳版本。”</li><li>“先用两个能想象的画面帮我选，不要问技术参数。”</li><li>“只给一段英文正文，保留招牌上的中文。”</li><li>“给我一张审美卡片，只适用这次项目。”</li></ul>
+<p>Atelier 写指令，修图、剪辑与渲染交给你选择的工具。本机版不附加网络服务或后台任务。只有任务需要且你允许联网时，才通过当前对话可用的工具查询公开资料。你可以直接说“只根据我发来的内容”。</p>
+</div></section>
+<section class="guide" id="tests" hidden>
+<div class="overline">Atelier · @VERSION@</div><h1>从这里开始。</h1>
+<p class="note">这本离线手册收录了 11 个提问场景，展示如何把直觉转成一份可交给下游工具的创作委托。</p>
+<div class="unit"><h2>安装与使用</h2><p>在已支持插件的 Codex CLI 中依次运行以下命令。已安装 Atelier 的用户直接在新对话中选择对应入口即可。</p>
+<pre>codex plugin marketplace add DemerzelWang/atelier
+codex plugin add atelier@atelier-community</pre>
+<p>从「实战样例」复制一条请求或成稿。若你的任务依赖照片、原片或其他附件，请将它们提供给实际使用的工具。</p></div>
+<div class="unit"><h2>这些示范如何阅读</h2>
+<p>示范稿按工作流编写，不是模型评测结果。具体输出取决于素材、上下文与可用工具。不要把范例中的题材、参数或色彩当成固定偏好。</p>
+<p>本册没有外部请求、后台存档或统计跟踪。点击复制时才尝试写入剪贴板。插件使用期间的对话与联网由宿主工具管理。</p>
+<p>© 2026 DemerzelWang · MIT License</p></div></section>
+</main></div>
+<div role="status" id="hint" hidden></div>
+<script id="dataset" type="application/json">@DATA@</script>
+<script>
+'use strict';
+const {cases,entries}=JSON.parse(document.getElementById('dataset').textContent);
+const $=s=>document.getElementById(s);
+const el=(tag,txt='',cls='')=>{const e=document.createElement(tag);e.textContent=txt;if(cls)e.className=cls;return e};
+let pos=0,timer;
+const tell=msg=>{clearTimeout(timer);$('hint').textContent=msg;$('hint').hidden=false;timer=setTimeout(()=>$('hint').hidden=true,1800)};
+function unit(label,content,copyMode='copy',sendText=content){
+ const div=el('div','','unit'+(copyMode==='user'?' user':'')+(/^[A-Z][a-z]+\s/.test(content)?' en':''));
+ const bar=el('div','','bar');bar.append(el('h2',label));div.append(bar);
+ div.append(el('div',content,'body'));
+ if(copyMode){
+ const btn=el('button','','copy'+(copyMode==='user'?' primary':''));
+ btn.innerHTML='<svg viewBox="0 0 20 20" aria-hidden="true"><rect x="7" y="6" width="10" height="12" rx="2"/><path d="M4 14H3V2h10v2"/></svg>';
+ btn.append(document.createTextNode(copyMode==='user'?'复制请求':'复制正文'));
+ btn.setAttribute('aria-label',label+' · '+btn.textContent);
+ btn.onclick=async()=>{
+   try{await navigator.clipboard.writeText(sendText);tell('已复制');return}catch{}
+   const a=el('textarea');a.value=sendText;a.setAttribute('aria-label','待复制的文字');div.append(a);a.focus();a.select();
+   let ok=false;try{ok=document.execCommand('copy')}catch{}
+   if(ok){a.remove();tell('已复制')}else{tell('文字已选中，按 Ctrl / ⌘ + C 复制');a.onblur=()=>a.remove()}
+ };bar.append(btn);
+ }
+ return div;
+}
+function show(i){
+ pos=(i+cases.length)%cases.length;
+ const c=cases[pos];
+ $('index').textContent='Nº '+c.num;$('entry').textContent=c.skill?'$atelier:'+c.skill:'交给现有制作工具';
+ $('title').textContent=c.title;$('brief').textContent=c.brief;
+ $('question').replaceChildren(unit(c.skill?'发给 Atelier':'直接制作请求',c.input,c.skill?'user':null,c.skill?'$atelier:'+c.skill+' '+c.input:c.input));
+ $('results').replaceChildren(...c.out.map(([k,v])=>unit(k,v,c.skill?'copy':null)));
+ $('review').replaceChildren(el('b','检查重点'),document.createTextNode(c.check));
+ $('count').textContent=c.num+' / '+cases.length;
+ Array.from($('choices').children).forEach((b,j)=>{b.classList.toggle('active',pos===j);b.setAttribute('aria-pressed',String(pos===j))});
+ $('mobile').value=String(pos);
+ window.scrollTo(0,0)
+}
+cases.forEach((c,i)=>{
+ const btn=el('button');btn.append(el('span',c.num),document.createTextNode(c.topic));btn.onclick=()=>show(i);$('choices').append(btn);
+ const opt=el('option',c.num+'　'+c.topic);opt.value=String(i);$('mobile').append(opt)
+});
+$('mobile').onchange=e=>show(Number(e.target.value));
+$('next').onclick=()=>show(pos+1);$('prev').onclick=()=>show(pos-1);
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{
+ for(const s of document.querySelectorAll('main>section'))s.hidden=s.id!==b.dataset.page;
+ for(const a of document.querySelectorAll('nav button')){a.classList.toggle('active',a===b);a.setAttribute('aria-pressed',String(a===b))}
+ window.scrollTo(0,0)
+});
+for(const item of entries)$('entries').append(unit(item.display_name,item.default_prompt,'user'));
+show(0);
+</script></body></html>

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Atelier · 创意探索"
+  short_description: "通过几个能看见的具体画面，帮你选择作品视角与情绪方向"
+  default_prompt: "$atelier:creative-exploration 想做一部不太像旅游宣传片的城市短片。给我几个能想象出来的方向，帮我选一个。"
+policy:
+  allow_implicit_invocation: true
