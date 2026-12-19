@@ -1,5 +1,5 @@
 interface:
-  display_name: "Atelier · 提示词适配"
+  display_name: "Prompt Adapter · 提示词适配"
   short_description: "将同一创意转成建模、剪辑、图像或视频工具能使用的提示词"
   default_prompt: "$atelier:prompt-adapter 把这份方案改成中文 Blender 委托、英文静帧 Prompt 和英文视频 Prompt，三版保留同一场景。"
 policy:

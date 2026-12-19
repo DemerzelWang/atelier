@@ -1,5 +1,5 @@
 interface:
-  display_name: "Atelier · 创意总监"
+  display_name: "Creative Director · 创意总监"
   short_description: "把你脑海里的画面写成一份适合目标工具的专业创作提示词"
   default_prompt: "$atelier:creative-director 我想要一个真实又有诗意的江湖。请写一份可以交给 Blender Agent 的导演委托。"
 policy:
